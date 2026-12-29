@@ -6,23 +6,24 @@
 
 ---
 
-## Tải xuống phiên bản mới nhất (`v1.38.0`)
+## Tải xuống phiên bản mới nhất (`v1.39.0`)
 
 - **Trang phát hành mới nhất:** [OpenNDE Studio Releases (Latest)](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/latest)
-- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.38.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.38.0/OpenNDE_Studio_Setup_v1.38.0_x64.exe) (`77,209,519` bytes / ~73.6 MB)
+- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.39.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.39.0/OpenNDE_Studio_Setup_v1.39.0_x64.exe) (`77,251,745` bytes / ~73.7 MB)
 - **Kiểm tra toàn vẹn SHA-256:**
   ```text
-  fb933ead123a49a53b5e3453d36f90e81c05c6d91d8d1facc4c43676600a7392  OpenNDE_Studio_Setup_v1.38.0_x64.exe
+  e2cbf843dd39cda49b74e21a7d2717932fe3a080594dbbf42009c3b0ffe23ad9  OpenNDE_Studio_Setup_v1.39.0_x64.exe
   ```
   Chạy trên PowerShell để xác minh file tải về:
   ```powershell
-  Get-FileHash .\OpenNDE_Studio_Setup_v1.38.0_x64.exe -Algorithm SHA256
+  Get-FileHash .\OpenNDE_Studio_Setup_v1.39.0_x64.exe -Algorithm SHA256
   ```
+- **Tự động cập nhật (mới từ v1.39.0):** Phần mềm tự phát hiện phiên bản mới khi khởi động, hỗ trợ tải bộ cài trong nền, xác minh mã `SHA-256` tự động và cài đặt nâng cấp giữ nguyên cấu hình.
 
 ### Yêu cầu hệ thống
 - **Hệ điều hành:** Windows 10 / Windows 11 (64-bit)
 - **Dung lượng trống:** Tối thiểu 350 MB
-- **Kết nối Internet:** Chỉ cần khi đăng ký dùng thử, kích hoạt/chuyển đổi máy hoặc xác thực định kỳ mỗi 30 ngày (dữ liệu `.nde` và báo cáo được xử lý **100% cục bộ** trên máy tính của bạn).
+- **Kết nối Internet:** Chỉ cần khi đăng ký dùng thử, kích hoạt/chuyển đổi máy, kiểm tra cập nhật hoặc xác thực định kỳ mỗi 30 ngày (dữ liệu `.nde` và báo cáo được xử lý **100% cục bộ** trên máy tính của bạn).
 
 ---
 
@@ -48,7 +49,8 @@
 
 Official public Windows x64 installer distribution repository for **OpenNDE Studio** by **Vietnam Inspection Solutions Co., Ltd. (VISCO)** ([visco.com.vn](https://visco.com.vn)).
 
-- **Latest installer:** `OpenNDE_Studio_Setup_v1.38.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: fb933ead123a49a53b5e3453d36f90e81c05c6d91d8d1facc4c43676600a7392`).
+- **Latest installer:** `OpenNDE_Studio_Setup_v1.39.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: e2cbf843dd39cda49b74e21a7d2717932fe3a080594dbbf42009c3b0ffe23ad9`).
+- **Automatic Updates:** Built-in release detector checks `OpenNDE-Studio-Releases` on startup, verifies SHA-256 checksums, and supports optional background download & silent upgrade.
 - **60-Day Free Trial:** Automatic issuance after entering Name, Company, and Email inside the app.
 - **Perpetual License:** Contact VISCO (`info@visco.com.vn`) to purchase a transferable key (`NDE-PRO-XXXX-XXXX-XXXX-XXXX`) with 30-day offline grace.
 - See [`EULA.md`](EULA.md), [`NOTICE`](NOTICE), and [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) for commercial licensing, Evident MIT format attribution, and Qt 6 / PySide6 GNU LGPL v3 notices.
