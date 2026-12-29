@@ -6,21 +6,21 @@
 
 ---
 
-## Tải xuống phiên bản mới nhất (`v1.44.0`)
+## Tải xuống phiên bản mới nhất (`v1.45.0`)
 
 - **Trang phát hành mới nhất:** [OpenNDE Studio Releases (Latest)](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/latest)
-- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.44.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.44.0/OpenNDE_Studio_Setup_v1.44.0_x64.exe) (`77,283,069` bytes / ~73.7 MB)
+- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.45.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.45.0/OpenNDE_Studio_Setup_v1.45.0_x64.exe) (`77,318,605` bytes / ~73.7 MB)
 - **Kiểm tra toàn vẹn SHA-256:**
   ```text
-  e43cc838f842b66549742ac497f413ca2118be6d01c1e31b8a8de1f8cb3fada0  OpenNDE_Studio_Setup_v1.44.0_x64.exe
+  ad6ac3593dbbd4a2509fd9bbf83e2e3828d4cbf2eec9a5b788c56c6f6a98b791  OpenNDE_Studio_Setup_v1.45.0_x64.exe
   ```
   Chạy trên PowerShell để xác minh file tải về:
   ```powershell
-  Get-FileHash .\OpenNDE_Studio_Setup_v1.44.0_x64.exe -Algorithm SHA256
+  Get-FileHash .\OpenNDE_Studio_Setup_v1.45.0_x64.exe -Algorithm SHA256
   ```
+- **Điểm mới v1.45.0:** Khắc phục lỗi xuất báo cáo PDF/DOCX trên bản cài Windows (`No module named 'opennde_studio.reporting'`); thêm công tắc **Con trỏ (`Cursors`)** trong menu **Display** để ẩn/hiện đồng loạt các đường và nhãn con trỏ `Data / R / M` trên cả 4 viewport và **Multiple PA** (giữ nguyên tọa độ và nhãn đỉnh A-Scan); chuyển toàn bộ 8 nút Bật/Tắt trong menu **Display** sang công tắc gạt **Toggle Switch** (xanh lá BẬT / xám TẮT).
 - **Điểm mới v1.44.0:** Nạp trước nền 2 giai đoạn (prewarm) sau khi giao diện mở ổn định — giữ màn hình khởi động nhanh, đồng thời tải sẵn `scipy`, `h5py`, bộ định cỡ 6 dB drop, xuất báo cáo PDF/DOCX, hộp thoại và `MergeWorkspace` để thao tác đầu tiên (đặc biệt kéo khung định cỡ 6 dB drop) mượt tức thì.
 - **Điểm mới v1.43.0:** Hiển thị `ND` cho `DA`, `PA`, `SA`, `ViA` khi xung A-Scan chưa vượt ngưỡng Gate A và luôn gập độ sâu `DA` theo các skip (`≤` chiều dày vật liệu); giữ cố định 3 nút **Add Indication**, **Indications**, **Export Report** trên cả 3 tab **File / Gates / Display**; chuyển chọn mô hình **Video Smooth** vào **Settings** và đưa **Settings | Help | About** sang bên phải thanh menu trên cùng.
-- **Điểm mới v1.42.0:** Di chuyển con trỏ **Data / Reference / Measurement** bằng phím mũi tên (`←/→`, `↑/↓`) trong viewport đang chọn; đồng nhất chiều cao nhãn trục `Data / R / M` (`10pt Bold`) và chống đè nhãn thông minh.
 
 ### Yêu cầu hệ thống
 - **Hệ điều hành:** Windows 10 / Windows 11 (64-bit)
@@ -51,10 +51,10 @@
 
 Official public Windows x64 installer distribution repository for **OpenNDE Studio** by **Vietnam Inspection Solutions Co., Ltd. (VISCO)** ([visco.com.vn](https://visco.com.vn)).
 
-- **Latest installer:** `OpenNDE_Studio_Setup_v1.44.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: e43cc838f842b66549742ac497f413ca2118be6d01c1e31b8a8de1f8cb3fada0`).
-- **What's New (v1.44.0):** Two-stage background prewarm after the UI settles — preserves fast splash startup while preloading `scipy`, `h5py`, 6 dB drop sizing, PDF/DOCX reporting, dialogs, and `MergeWorkspace` so first-use interactions are instant.
-- **Previous (v1.43.0):** Shows `ND` for `DA`, `PA`, `SA`, `ViA` when no A-Scan pulse crosses Gate A and always folds `DA` across skips (`≤` material thickness); keeps **Add Indication**, **Indications**, and **Export Report** visible on **File**, **Gates**, and **Display** tabs; moves the **Video Smooth** model selector into **Settings** and places **Settings | Help | About** on the right of the top bar.
-- **Earlier (v1.42.0):** Arrow-key nudging (`←/→`, `↑/↓`) for the active **Data / Reference / Measurement** cursor inside the active viewport; equal-height `Data / R / M` axis badges (`10pt Bold`) with smart two-stage anti-overlap placement.
+- **Latest installer:** `OpenNDE_Studio_Setup_v1.45.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: ad6ac3593dbbd4a2509fd9bbf83e2e3828d4cbf2eec9a5b788c56c6f6a98b791`).
+- **What's New (v1.45.0):** Fixes PDF/DOCX report export in packaged Windows builds (`No module named 'opennde_studio.reporting'`); adds a **Cursors** toggle in the **Display** ribbon to hide/show all `Data / R / M` cursor lines and axis badges across all 4 views and **Multiple PA** (preserving cursor coordinates and A-Scan peak label); converts all 8 **Display** On/Off controls to animated pill **Toggle Switches** (green ON / gray OFF).
+- **Previous (v1.44.0):** Two-stage background prewarm after the UI settles — preserves fast splash startup while preloading `scipy`, `h5py`, 6 dB drop sizing, PDF/DOCX reporting, dialogs, and `MergeWorkspace` so first-use interactions are instant.
+- **Earlier (v1.43.0):** Shows `ND` for `DA`, `PA`, `SA`, `ViA` when no A-Scan pulse crosses Gate A and always folds `DA` across skips (`≤` material thickness); keeps **Add Indication**, **Indications**, and **Export Report** visible on **File**, **Gates**, and **Display** tabs; moves the **Video Smooth** model selector into **Settings** and places **Settings | Help | About** on the right of the top bar.
 - **Automatic Updates:** Built-in release detector checks `OpenNDE-Studio-Releases` on startup, verifies SHA-256 checksums, and supports optional background download & silent upgrade.
 - **60-Day Free Trial:** Automatic issuance after entering Name, Company, and Email inside the app.
 - **Perpetual License:** Contact VISCO (`info@visco.com.vn`) to purchase a transferable key (`NDE-PRO-XXXX-XXXX-XXXX-XXXX`) with 30-day offline grace.
