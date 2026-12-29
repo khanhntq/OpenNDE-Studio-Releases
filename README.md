@@ -6,19 +6,20 @@
 
 ---
 
-## Tải xuống phiên bản mới nhất (`v1.39.0`)
+## Tải xuống phiên bản mới nhất (`v1.40.0`)
 
 - **Trang phát hành mới nhất:** [OpenNDE Studio Releases (Latest)](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/latest)
-- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.39.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.39.0/OpenNDE_Studio_Setup_v1.39.0_x64.exe) (`77,251,745` bytes / ~73.7 MB)
+- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.40.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.40.0/OpenNDE_Studio_Setup_v1.40.0_x64.exe) (`77,247,630` bytes / ~73.7 MB)
 - **Kiểm tra toàn vẹn SHA-256:**
   ```text
-  e2cbf843dd39cda49b74e21a7d2717932fe3a080594dbbf42009c3b0ffe23ad9  OpenNDE_Studio_Setup_v1.39.0_x64.exe
+  97d1799fbd00dec6dd3a325afbc8388b645c589a813f0f65b79dde59b4217dc0  OpenNDE_Studio_Setup_v1.40.0_x64.exe
   ```
   Chạy trên PowerShell để xác minh file tải về:
   ```powershell
-  Get-FileHash .\OpenNDE_Studio_Setup_v1.39.0_x64.exe -Algorithm SHA256
+  Get-FileHash .\OpenNDE_Studio_Setup_v1.40.0_x64.exe -Algorithm SHA256
   ```
-- **Tự động cập nhật (mới từ v1.39.0):** Phần mềm tự phát hiện phiên bản mới khi khởi động, hỗ trợ tải bộ cài trong nền, xác minh mã `SHA-256` tự động và cài đặt nâng cấp giữ nguyên cấu hình.
+- **Điểm mới v1.40.0:** Thanh menu góc phải tối giản (`Settings | Help | About`), chuyển trạng thái phiên bản `NDE /Private` lên thanh tiêu đề ứng dụng, giao diện mặc định **Tiếng Anh** (chuyển Việt/Anh trong **Settings**), và hỗ trợ chuyển đổi **Hệ Mét (`mm`) / Hệ Inch (`in`)** trực tiếp theo thời gian thực.
+- **Tự động cập nhật (từ v1.39.0):** Phần mềm tự phát hiện phiên bản mới khi khởi động, hỗ trợ tải bộ cài trong nền, xác minh mã `SHA-256` tự động và cài đặt nâng cấp giữ nguyên cấu hình.
 
 ### Yêu cầu hệ thống
 - **Hệ điều hành:** Windows 10 / Windows 11 (64-bit)
@@ -49,7 +50,8 @@
 
 Official public Windows x64 installer distribution repository for **OpenNDE Studio** by **Vietnam Inspection Solutions Co., Ltd. (VISCO)** ([visco.com.vn](https://visco.com.vn)).
 
-- **Latest installer:** `OpenNDE_Studio_Setup_v1.39.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: e2cbf843dd39cda49b74e21a7d2717932fe3a080594dbbf42009c3b0ffe23ad9`).
+- **Latest installer:** `OpenNDE_Studio_Setup_v1.40.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: 97d1799fbd00dec6dd3a325afbc8388b645c589a813f0f65b79dde59b4217dc0`).
+- **What's New (v1.40.0):** Decluttered top-right navigation bar (`Settings | Help | About`), window-title NDE version/`/Private` status, default English UI (VI/EN switch in Settings), and live **Metric (`mm`) / Imperial (`in`)** unit switching.
 - **Automatic Updates:** Built-in release detector checks `OpenNDE-Studio-Releases` on startup, verifies SHA-256 checksums, and supports optional background download & silent upgrade.
 - **60-Day Free Trial:** Automatic issuance after entering Name, Company, and Email inside the app.
 - **Perpetual License:** Contact VISCO (`info@visco.com.vn`) to purchase a transferable key (`NDE-PRO-XXXX-XXXX-XXXX-XXXX`) with 30-day offline grace.
