@@ -6,21 +6,21 @@
 
 ---
 
-## Tải xuống phiên bản mới nhất (`v1.41.0`)
+## Tải xuống phiên bản mới nhất (`v1.42.0`)
 
 - **Trang phát hành mới nhất:** [OpenNDE Studio Releases (Latest)](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/latest)
-- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.41.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.41.0/OpenNDE_Studio_Setup_v1.41.0_x64.exe) (`77,258,178` bytes / ~73.7 MB)
+- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.42.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.42.0/OpenNDE_Studio_Setup_v1.42.0_x64.exe) (`77,261,852` bytes / ~73.7 MB)
 - **Kiểm tra toàn vẹn SHA-256:**
   ```text
-  bda7cce5cbf3ec27e9e7559d5dff05a162fca49715e75511f112ea7e2deecf21  OpenNDE_Studio_Setup_v1.41.0_x64.exe
+  d31d13833351f07673bf89bf51d29012126f098d856fec7b30ad15b2e51158c6  OpenNDE_Studio_Setup_v1.42.0_x64.exe
   ```
   Chạy trên PowerShell để xác minh file tải về:
   ```powershell
-  Get-FileHash .\OpenNDE_Studio_Setup_v1.41.0_x64.exe -Algorithm SHA256
+  Get-FileHash .\OpenNDE_Studio_Setup_v1.42.0_x64.exe -Algorithm SHA256
   ```
+- **Điểm mới v1.42.0:** Di chuyển con trỏ **Data / Reference / Measurement** bằng phím mũi tên (`←/→`, `↑/↓`) trong viewport đang chọn; đồng nhất chiều cao nhãn trục `Data / R / M` (`10pt Bold`) và chống đè nhãn thông minh (tự dịch ngược chiều khi còn chạm con trỏ, lật nhãn phụ sang cạnh đối diện nếu hết chỗ).
 - **Điểm mới v1.41.0:** Màn hình **Help (`F1`)** tối giản 2 cột mở toàn màn hình kèm 6 hình minh họa (bổ sung **zoom riêng từng trục** bằng cuộn chuột khi rê lên thanh trục); chuyển `Settings | Help | About` sang bên trái, chuyển `Add Indication`, `Indications`, `Export Report` sang bên phải kèm bộ icon vector rõ nét.
 - **Điểm mới v1.40.0:** Chuyển trạng thái `NDE /Private` lên thanh tiêu đề ứng dụng, giao diện mặc định **Tiếng Anh** (chuyển Việt/Anh trong **Settings**), và hỗ trợ chuyển đổi **Hệ Mét (`mm`) / Hệ Inch (`in`)** trực tiếp theo thời gian thực.
-- **Tự động cập nhật (từ v1.39.0):** Phần mềm tự phát hiện phiên bản mới khi khởi động, hỗ trợ tải bộ cài trong nền, xác minh mã `SHA-256` tự động và cài đặt nâng cấp giữ nguyên cấu hình.
 
 ### Yêu cầu hệ thống
 - **Hệ điều hành:** Windows 10 / Windows 11 (64-bit)
@@ -51,9 +51,10 @@
 
 Official public Windows x64 installer distribution repository for **OpenNDE Studio** by **Vietnam Inspection Solutions Co., Ltd. (VISCO)** ([visco.com.vn](https://visco.com.vn)).
 
-- **Latest installer:** `OpenNDE_Studio_Setup_v1.41.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: bda7cce5cbf3ec27e9e7559d5dff05a162fca49715e75511f112ea7e2deecf21`).
-- **What's New (v1.41.0):** Full-screen minimalist **Help (`F1`)** guide with 2-column keycaps and 6 crisp illustrations (including **single-axis scroll zoom** when hovering any axis bar); `Settings | Help | About` on the left, `Add Indication`, `Indications`, and `Export Report` on the right with HiDPI vector icons.
-- **Previous (v1.40.0):** Window-title NDE version/`/Private` status, default English UI (VI/EN switch in Settings), and live **Metric (`mm`) / Imperial (`in`)** unit switching.
+- **Latest installer:** `OpenNDE_Studio_Setup_v1.42.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: d31d13833351f07673bf89bf51d29012126f098d856fec7b30ad15b2e51158c6`).
+- **What's New (v1.42.0):** Arrow-key nudging (`←/→`, `↑/↓`) for the active **Data / Reference / Measurement** cursor inside the active viewport; equal-height `Data / R / M` axis badges (`10pt Bold`) with smart two-stage anti-overlap placement (opposite-direction slide while touching the cursor, then flipping secondary badge(s) to the opposite edge).
+- **Previous (v1.41.0):** Full-screen minimalist **Help (`F1`)** guide with 2-column keycaps and 6 crisp illustrations (including **single-axis scroll zoom** when hovering any axis bar); `Settings | Help | About` on the left, `Add Indication`, `Indications`, and `Export Report` on the right with HiDPI vector icons.
+- **Earlier (v1.40.0):** Window-title NDE version/`/Private` status, default English UI (VI/EN switch in Settings), and live **Metric (`mm`) / Imperial (`in`)** unit switching.
 - **Automatic Updates:** Built-in release detector checks `OpenNDE-Studio-Releases` on startup, verifies SHA-256 checksums, and supports optional background download & silent upgrade.
 - **60-Day Free Trial:** Automatic issuance after entering Name, Company, and Email inside the app.
 - **Perpetual License:** Contact VISCO (`info@visco.com.vn`) to purchase a transferable key (`NDE-PRO-XXXX-XXXX-XXXX-XXXX`) with 30-day offline grace.
