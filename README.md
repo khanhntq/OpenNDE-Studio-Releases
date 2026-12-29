@@ -6,17 +6,17 @@
 
 ---
 
-## Tải xuống phiên bản mới nhất (`v1.37.1`)
+## Tải xuống phiên bản mới nhất (`v1.38.0`)
 
 - **Trang phát hành mới nhất:** [OpenNDE Studio Releases (Latest)](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/latest)
-- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.37.1_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.37.1/OpenNDE_Studio_Setup_v1.37.1_x64.exe) (`77,235,057` bytes / ~73.7 MB)
+- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.38.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.38.0/OpenNDE_Studio_Setup_v1.38.0_x64.exe) (`77,209,519` bytes / ~73.6 MB)
 - **Kiểm tra toàn vẹn SHA-256:**
   ```text
-  58b05cd9ac4995a2e5bf58892fefb2f8686e00dfea5481ae2b42e3e84924e011  OpenNDE_Studio_Setup_v1.37.1_x64.exe
+  fb933ead123a49a53b5e3453d36f90e81c05c6d91d8d1facc4c43676600a7392  OpenNDE_Studio_Setup_v1.38.0_x64.exe
   ```
   Chạy trên PowerShell để xác minh file tải về:
   ```powershell
-  Get-FileHash .\OpenNDE_Studio_Setup_v1.37.1_x64.exe -Algorithm SHA256
+  Get-FileHash .\OpenNDE_Studio_Setup_v1.38.0_x64.exe -Algorithm SHA256
   ```
 
 ### Yêu cầu hệ thống
@@ -48,7 +48,7 @@
 
 Official public Windows x64 installer distribution repository for **OpenNDE Studio** by **Vietnam Inspection Solutions Co., Ltd. (VISCO)** ([visco.com.vn](https://visco.com.vn)).
 
-- **Latest installer:** `OpenNDE_Studio_Setup_v1.37.1_x64.exe` (Windows 10/11 64-bit, `SHA-256: 58b05cd9ac4995a2e5bf58892fefb2f8686e00dfea5481ae2b42e3e84924e011`).
+- **Latest installer:** `OpenNDE_Studio_Setup_v1.38.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: fb933ead123a49a53b5e3453d36f90e81c05c6d91d8d1facc4c43676600a7392`).
 - **60-Day Free Trial:** Automatic issuance after entering Name, Company, and Email inside the app.
 - **Perpetual License:** Contact VISCO (`info@visco.com.vn`) to purchase a transferable key (`NDE-PRO-XXXX-XXXX-XXXX-XXXX`) with 30-day offline grace.
 - See [`EULA.md`](EULA.md), [`NOTICE`](NOTICE), and [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) for commercial licensing, Evident MIT format attribution, and Qt 6 / PySide6 GNU LGPL v3 notices.
