@@ -3,7 +3,7 @@ NOTICE & ATTRIBUTION
 
 1. Upstream Fork Attribution (Evident NDE Open File Format)
 -----------------------------------------------------------
-This repository (OpenNDE Studio by VISCO) is an independent fork of
+This repository (khanhntq/NDE_Open_File_Format_VISCO) is an independent fork of
 the official NDE Open File Format repository published by Evident:
 
   Upstream repository : https://github.com/Evident-Industrial/NDE_Open_File_Format
@@ -29,17 +29,18 @@ additions are developed and maintained by:
   Address : 60 Vong Thi Street, Tay Ho District, Hanoi, Vietnam
 
 Copyright (c) 2026 Vietnam Inspection Solutions Co., Ltd. (VISCO).
-Open-source releases through v1.22.0 are licensed under the MIT License (see LICENSE).
-Commercial Microsoft Store MSIX distributions (v2.0.0+) are governed by
-`opennde_studio/EULA_COMMERCIAL.md` while preserving upstream Evident MIT notices
-and GNU LGPL v3 compliance for PySide6 / Qt 6.
+Historical open-source releases through v1.22.0 are licensed under the MIT License
+(see LICENSE). Commercial Windows distributions (v1.23.0+, including standalone
+`.exe` installers and Microsoft Store MSIX packages) are proprietary closed-source
+software governed by `opennde_studio/EULA_COMMERCIAL.md` while preserving upstream
+Evident MIT notices and full GNU LGPL v3 compliance for PySide6 / shiboken6 / Qt 6.
 
 3. Independence & Trademark Notice
 ----------------------------------
-OpenNDE Studio is an independent open-source software project developed by
-VISCO based on the publicly documented, MIT-licensed NDE Open File Format
-specification. OpenNDE Studio is NOT an official Evident software product and
-is not affiliated with, sponsored by, or endorsed by Evident Corporation.
+OpenNDE Studio is an independent closed-source commercial software application
+developed by VISCO based on the publicly documented, MIT-licensed NDE Open File
+Format specification. OpenNDE Studio is NOT an official Evident software product
+and is not affiliated with, sponsored by, or endorsed by Evident Corporation.
 
 Evident®, OmniScan™, OmniPC™, WeldSight™, MXU™, PipeWIZARD™, AeroView™,
 NORTEC™, and UNIS™ are trademarks or registered trademarks of Evident
@@ -56,13 +57,15 @@ with proprietary Evident software.
 
 4. Third-Party Open-Source Software (Windows Binary Distributions)
 ------------------------------------------------------------------
-Prebuilt Windows distributions of OpenNDE Studio (including Microsoft Store MSIX
-packages containing the native C++/WinRT `store_bridge.dll` and Cython licensing
-extensions) bundle open-source libraries under their respective licenses —
-notably Qt for Python (PySide6 / Qt 6) under the GNU LGPL v3, packaged as
-dynamically replaceable shared libraries in onedir layout. See
-`opennde_studio/THIRD_PARTY_LICENSES.md` for complete license texts,
-attribution notices, and LGPL v3 relinking/source instructions.
+Prebuilt Windows distributions of OpenNDE Studio (standalone Inno Setup `.exe`
+installers and Microsoft Store MSIX packages containing the native C++/WinRT
+`store_bridge.dll` and Cython licensing extensions) bundle open-source libraries
+under their respective licenses — notably Qt for Python (PySide6 / shiboken6 /
+Qt 6) under the GNU LGPL v3, packaged as dynamically replaceable shared libraries
+in onedir layout. Complete unmodified texts of GNU LGPL v3 (`LICENSE.LGPLv3`)
+and GNU GPL v3 (`LICENSE.GPLv3`) are included alongside the application. See
+`THIRD_PARTY_LICENSES.md` for complete library listings, attribution notices,
+and LGPL v3 relinking/source instructions.
 
 5. Real-World Sample Test Data Attribution (`opennde_studio/tests/fixtures/`)
 -----------------------------------------------------------------------------

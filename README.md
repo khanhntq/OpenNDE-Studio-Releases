@@ -2,25 +2,25 @@
 
 **OpenNDE Studio** là phần mềm phân tích dữ liệu kiểm tra siêu âm **PAUT/UT** và ghép nối mối hàn định dạng **NDE Open File Format (`.nde` v3.3 – v4.4.0)**, do **Công ty TNHH Giải pháp Kiểm định Việt Nam (VISCO)** phát triển.
 
-> **Lưu ý:** Kho lưu trữ này **chỉ chứa bộ cài Windows chính thức (`.exe`) và tài liệu bản quyền công khai** — **hoàn toàn không chứa mã nguồn phần mềm** (mã nguồn nằm tại kho lưu trữ riêng tư). Trên trang *Releases*, 2 mục `Source code (zip)` và `Source code (tar.gz)` được GitHub tự động hiển thị mặc định cho mọi Release (chúng chỉ nén 4 tệp tài liệu `README.md`, `EULA.md`, `NOTICE`, `THIRD_PARTY_LICENSES.md`). Vui lòng tải tệp **`OpenNDE_Studio_Setup_..._x64.exe`**.
+> **Lưu ý:** Kho lưu trữ này **chỉ chứa bộ cài Windows chính thức (`.exe`) và tài liệu bản quyền công khai** — **hoàn toàn không chứa mã nguồn phần mềm** (mã nguồn nằm tại kho lưu trữ riêng tư). Trên trang *Releases*, 2 mục `Source code (zip)` và `Source code (tar.gz)` được GitHub tự động hiển thị mặc định cho mọi Release (chúng chỉ nén 6 tệp tài liệu `README.md`, `EULA.md`, `LICENSE.LGPLv3`, `LICENSE.GPLv3`, `NOTICE`, `THIRD_PARTY_LICENSES.md`). Vui lòng tải tệp **`OpenNDE_Studio_Setup_..._x64.exe`**.
 
 ---
 
-## Tải xuống phiên bản mới nhất (`v1.47.0`)
+## Tải xuống phiên bản mới nhất (`v1.48.0`)
 
 - **Trang phát hành mới nhất:** [OpenNDE Studio Releases (Latest)](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/latest)
-- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.47.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.47.0/OpenNDE_Studio_Setup_v1.47.0_x64.exe) (`77,322,935` bytes / ~73.7 MB)
+- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.48.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.48.0/OpenNDE_Studio_Setup_v1.48.0_x64.exe) (`77,350,651` bytes / ~73.8 MB)
 - **Kiểm tra toàn vẹn SHA-256:**
   ```text
-  1a123004380b968e2cefd73646be5df44fefd8584ee96e2932c198a5cdfcd391  OpenNDE_Studio_Setup_v1.47.0_x64.exe
+  9d87e1c769f503526b8c65c785bb74b6fc76b4a803e71fc2a3b9841694ddcb6e  OpenNDE_Studio_Setup_v1.48.0_x64.exe
   ```
   Chạy trên PowerShell để xác minh file tải về:
   ```powershell
-  Get-FileHash .\OpenNDE_Studio_Setup_v1.47.0_x64.exe -Algorithm SHA256
+  Get-FileHash .\OpenNDE_Studio_Setup_v1.48.0_x64.exe -Algorithm SHA256
   ```
+- **Điểm mới v1.48.0:** Hoàn thiện tuân thủ **GNU LGPL v3** — đóng gói kèm toàn văn `LICENSE.LGPLv3` & `LICENSE.GPLv3` trong bộ cài `.exe` và MSIX; trình cài đặt hiển thị & cài `EULA_COMMERCIAL.md`; đồng bộ `NOTICE`, `THIRD_PARTY_LICENSES.md`, `About`, PE metadata và `pyproject.toml`.
 - **Điểm mới v1.47.0:** Tăng cỡ chữ màn hình **Help (`F1`)** thêm `+3px` và phóng to hình minh họa lên `196×115` bố cục 2×3 rộng rãi kèm thanh cuộn dọc mượt; gọn gàng hộp thoại **About** (bỏ 3 nút liên kết ở chân hộp thoại).
 - **Điểm mới v1.46.0:** Thêm phím tắt nhanh cho 8 công tắc **Display** (`V`, `M`, `B`, `C`, `W`, `G`, `T`, `X`), **Reset Zoom (`Z`)**, **Softgain (`+`/`-`, `0`)**, **Add Indication (`A`)**, **Indications (`I`)**, **Xuất PDF (`Ctrl+E`) / Word (`Ctrl+Shift+E`)** kèm tooltip và màn hình **Help (`F1`)** bố cục 3 nhóm (26 phím tắt).
-- **Điểm mới v1.45.0:** Khắc phục lỗi xuất báo cáo PDF/DOCX trên bản cài Windows (`No module named 'opennde_studio.reporting'`); thêm công tắc **Con trỏ (`Cursors`)** trong menu **Display**; chuyển toàn bộ 8 nút Bật/Tắt trong menu **Display** sang công tắc gạt **Toggle Switch**.
 
 ### Yêu cầu hệ thống
 - **Hệ điều hành:** Windows 10 / Windows 11 (64-bit)
@@ -51,11 +51,11 @@
 
 Official public Windows x64 installer distribution repository for **OpenNDE Studio** by **Vietnam Inspection Solutions Co., Ltd. (VISCO)** ([visco.com.vn](https://visco.com.vn)).
 
-- **Latest installer:** `OpenNDE_Studio_Setup_v1.47.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: 1a123004380b968e2cefd73646be5df44fefd8584ee96e2932c198a5cdfcd391`).
-- **What's New (v1.47.0):** Enlarges all **Help (`F1`)** screen fonts by `+3px` and vector illustrations to `196×115` in a spacious 2×3 grid with smooth vertical scrolling; streamlines the **About** dialog by removing 3 redundant footer link buttons.
-- **Previous (v1.46.0):** Adds keyboard shortcuts for all 8 **Display** toggle switches (`V`, `M`, `B`, `C`, `W`, `G`, `T`, `X`), **Reset Zoom (`Z`)**, **Softgain (`+`/`-`, `0`)**, **Add Indication (`A`)**, **Indications (`I`)**, **Export PDF (`Ctrl+E`) / Word (`Ctrl+Shift+E`)**, updated tooltips, and a reorganized 3-section **Help (`F1`)** screen (26 shortcuts).
-- **Earlier (v1.45.0):** Fixes PDF/DOCX report export in packaged Windows builds (`No module named 'opennde_studio.reporting'`); adds a **Cursors** toggle in the **Display** ribbon; converts all 8 **Display** On/Off controls to animated pill **Toggle Switches**.
+- **Latest installer:** `OpenNDE_Studio_Setup_v1.48.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: 9d87e1c769f503526b8c65c785bb74b6fc76b4a803e71fc2a3b9841694ddcb6e`).
+- **What's New (v1.48.0):** Completes **GNU LGPL v3** compliance — bundles unmodified `LICENSE.LGPLv3` and `LICENSE.GPLv3` texts in both `.exe` and MSIX packages; Inno Setup displays and installs `EULA_COMMERCIAL.md`; synchronizes `NOTICE`, `THIRD_PARTY_LICENSES.md`, `About`, PE metadata, and `pyproject.toml`.
+- **Previous (v1.47.0):** Enlarges all **Help (`F1`)** screen fonts by `+3px` and vector illustrations to `196×115` in a spacious 2×3 grid with smooth vertical scrolling; streamlines the **About** dialog by removing 3 redundant footer link buttons.
+- **Earlier (v1.46.0):** Adds keyboard shortcuts for all 8 **Display** toggle switches (`V`, `M`, `B`, `C`, `W`, `G`, `T`, `X`), **Reset Zoom (`Z`)**, **Softgain (`+`/`-`, `0`)**, **Add Indication (`A`)**, **Indications (`I`)**, **Export PDF (`Ctrl+E`) / Word (`Ctrl+Shift+E`)**, updated tooltips, and a reorganized 3-section **Help (`F1`)** screen (26 shortcuts).
 - **Automatic Updates:** Built-in release detector checks `OpenNDE-Studio-Releases` on startup, verifies SHA-256 checksums, and supports optional background download & silent upgrade.
 - **60-Day Free Trial:** Automatic issuance after entering Name, Company, and Email inside the app.
 - **Perpetual License:** Contact VISCO (`info@visco.com.vn`) to purchase a transferable key (`NDE-PRO-XXXX-XXXX-XXXX-XXXX`) with 30-day offline grace.
-- See [`EULA.md`](EULA.md), [`NOTICE`](NOTICE), and [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) for commercial licensing, Evident MIT format attribution, and Qt 6 / PySide6 GNU LGPL v3 notices.
+- See [`EULA.md`](EULA.md), [`NOTICE`](NOTICE), [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md), [`LICENSE.LGPLv3`](LICENSE.LGPLv3), and [`LICENSE.GPLv3`](LICENSE.GPLv3) for commercial licensing, Evident MIT format attribution, and Qt 6 / PySide6 / shiboken6 GNU LGPL v3 notices.
