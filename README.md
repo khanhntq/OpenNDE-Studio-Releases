@@ -6,21 +6,21 @@
 
 ---
 
-## Tải xuống phiên bản mới nhất (`v1.49.0`)
+## Tải xuống phiên bản mới nhất (`v1.50.0`)
 
 - **Trang phát hành mới nhất:** [OpenNDE Studio Releases (Latest)](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/latest)
-- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.49.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.49.0/OpenNDE_Studio_Setup_v1.49.0_x64.exe) (`77,356,142` bytes / ~73.8 MB)
+- **Bộ cài Windows `.exe` (64-bit):** [`OpenNDE_Studio_Setup_v1.50.0_x64.exe`](https://github.com/khanhntq/OpenNDE-Studio-Releases/releases/download/v1.50.0/OpenNDE_Studio_Setup_v1.50.0_x64.exe) (`77,383,188` bytes / ~73.8 MB)
 - **Kiểm tra toàn vẹn SHA-256:**
   ```text
-  b732f2426af19757e9c8f35369261a5979adc6372dd17072cbff85e18b0a7743  OpenNDE_Studio_Setup_v1.49.0_x64.exe
+  fb8773a7077228452ff7f41890f72b3cda543980719965dc8d0de7ff15e82b72  OpenNDE_Studio_Setup_v1.50.0_x64.exe
   ```
   Chạy trên PowerShell để xác minh file tải về:
   ```powershell
-  Get-FileHash .\OpenNDE_Studio_Setup_v1.49.0_x64.exe -Algorithm SHA256
+  Get-FileHash .\OpenNDE_Studio_Setup_v1.50.0_x64.exe -Algorithm SHA256
   ```
-- **Điểm mới v1.49.0:** Hoàn thiện tuân thủ **GNU LGPL v3** — đóng gói kèm toàn văn `LICENSE.LGPLv3` & `LICENSE.GPLv3` trong bộ cài `.exe` và MSIX; trình cài đặt hiển thị & cài `EULA_COMMERCIAL.md`; đồng bộ `NOTICE`, `THIRD_PARTY_LICENSES.md`, `About`, PE metadata và `pyproject.toml`.
-- **Điểm mới v1.47.0:** Tăng cỡ chữ màn hình **Help (`F1`)** thêm `+3px` và phóng to hình minh họa lên `196×115` bố cục 2×3 rộng rãi kèm thanh cuộn dọc mượt; gọn gàng hộp thoại **About** (bỏ 3 nút liên kết ở chân hộp thoại).
-- **Điểm mới v1.46.0:** Thêm phím tắt nhanh cho 8 công tắc **Display** (`V`, `M`, `B`, `C`, `W`, `G`, `T`, `X`), **Reset Zoom (`Z`)**, **Softgain (`+`/`-`, `0`)**, **Add Indication (`A`)**, **Indications (`I`)**, **Xuất PDF (`Ctrl+E`) / Word (`Ctrl+Shift+E`)** kèm tooltip và màn hình **Help (`F1`)** bố cục 3 nhóm (26 phím tắt).
+- **Điểm mới v1.50.0:** Tách bạch hoàn toàn **Data Merge** (mỗi Group giữ nguyên `specimens`, Skew và lớp phủ mối hàn riêng, không tự sinh `DUAL-SIDED`) và **Volumetric Merge (`VM-*`)** — cho phép chọn các Group cần gộp, **6 chế độ hợp nhất mối hàn** (`Max Amplitude`, `Folded True Depth 0→T` nội suy liên tục theo từng leg/skip, `Average`, `RMS`, `Group Priority`, `Coincidence`), dựng **Corrected Volumetric C-Scan & B-Scan** từ thể tích S-Scan, con trỏ dọc **Index** không tia xiên trên S-Scan và **A-Scan tổng hợp** theo lát cắt.
+- **Điểm mới v1.49.0:** Phân tách rõ **Data Merge** và **Volumetric Merge** trên tab Gộp file; mở nhiều file `.nde` tự chuyển sang tab Merge File; bổ sung xem trước **Dual-Sided Live Preview** độc lập 2 phía.
+- **Điểm mới v1.48.0:** Hoàn thiện tuân thủ **GNU LGPL v3** — đóng gói kèm toàn văn `LICENSE.LGPLv3` & `LICENSE.GPLv3` trong bộ cài `.exe` và MSIX; trình cài đặt hiển thị & cài `EULA_COMMERCIAL.md`; đồng bộ `NOTICE`, `THIRD_PARTY_LICENSES.md`, `About`, PE metadata và `pyproject.toml`.
 
 ### Yêu cầu hệ thống
 - **Hệ điều hành:** Windows 10 / Windows 11 (64-bit)
@@ -51,10 +51,10 @@
 
 Official public Windows x64 installer distribution repository for **OpenNDE Studio** by **Vietnam Inspection Solutions Co., Ltd. (VISCO)** ([visco.com.vn](https://visco.com.vn)).
 
-- **Latest installer:** `OpenNDE_Studio_Setup_v1.49.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: b732f2426af19757e9c8f35369261a5979adc6372dd17072cbff85e18b0a7743`).
-- **What's New (v1.49.0):** Completes **GNU LGPL v3** compliance — bundles unmodified `LICENSE.LGPLv3` and `LICENSE.GPLv3` texts in both `.exe` and MSIX packages; Inno Setup displays and installs `EULA_COMMERCIAL.md`; synchronizes `NOTICE`, `THIRD_PARTY_LICENSES.md`, `About`, PE metadata, and `pyproject.toml`.
-- **Previous (v1.47.0):** Enlarges all **Help (`F1`)** screen fonts by `+3px` and vector illustrations to `196×115` in a spacious 2×3 grid with smooth vertical scrolling; streamlines the **About** dialog by removing 3 redundant footer link buttons.
-- **Earlier (v1.46.0):** Adds keyboard shortcuts for all 8 **Display** toggle switches (`V`, `M`, `B`, `C`, `W`, `G`, `T`, `X`), **Reset Zoom (`Z`)**, **Softgain (`+`/`-`, `0`)**, **Add Indication (`A`)**, **Indications (`I`)**, **Export PDF (`Ctrl+E`) / Word (`Ctrl+Shift+E`)**, updated tooltips, and a reorganized 3-section **Help (`F1`)** screen (26 shortcuts).
+- **Latest installer:** `OpenNDE_Studio_Setup_v1.50.0_x64.exe` (Windows 10/11 64-bit, `SHA-256: fb8773a7077228452ff7f41890f72b3cda543980719965dc8d0de7ff15e82b72`).
+- **What's New (v1.50.0):** Strictly separates **Data Merge** (per-group `specimens`, Skew, and weld overlays preserved; no auto `DUAL-SIDED` group) from **Volumetric Merge (`VM-*`)** — selective group fusion with **6 weld-inspection modes** (`Max Amplitude`, continuous per-leg `Folded True Depth 0→T`, `Average`, `RMS`, `Group Priority`, `Coincidence`), **Corrected Volumetric C-Scan & B-Scan** from stacked S-Scan slices, solid vertical **Index** cursor with zero slanted rays on S-Scan, and **synthesized depth A-Scan**.
+- **Previous (v1.49.0):** Clarifies **Data Merge** vs **Volumetric Merge** in the Merge File tab; routes multi-file `.nde` Open to Merge File; adds independent side-by-side **Dual-Sided Live Preview**.
+- **Earlier (v1.48.0):** Completes **GNU LGPL v3** compliance — bundles unmodified `LICENSE.LGPLv3` and `LICENSE.GPLv3` texts in both `.exe` and MSIX packages; Inno Setup displays and installs `EULA_COMMERCIAL.md`; synchronizes `NOTICE`, `THIRD_PARTY_LICENSES.md`, `About`, PE metadata, and `pyproject.toml`.
 - **Automatic Updates:** Built-in release detector checks `OpenNDE-Studio-Releases` on startup, verifies SHA-256 checksums, and supports optional background download & silent upgrade.
 - **60-Day Free Trial:** Automatic issuance after entering Name, Company, and Email inside the app.
 - **Perpetual License:** Contact VISCO (`info@visco.com.vn`) to purchase a transferable key (`NDE-PRO-XXXX-XXXX-XXXX-XXXX`) with 30-day offline grace.
